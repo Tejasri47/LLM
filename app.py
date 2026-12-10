@@ -26,7 +26,7 @@ with st.sidebar:
 
     model = st.selectbox(
         "Choose Model",
-        ["llama-3.1-8b-instant"]
+        ["openai/gpt-oss-20b"]
     )
 
 
